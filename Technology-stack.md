@@ -17,3 +17,5 @@
 
 * Angular
 * HTML/CSS
+
+![technology stack](https://raw.githubusercontent.com/manojpramesh/blockathon-demo/master/wiki-images/technology_stack.jpg)
