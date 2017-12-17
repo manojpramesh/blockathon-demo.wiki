@@ -13,8 +13,8 @@ For this particular project, we are trying to solve issues related to migrant wo
 ## Table of contents
 
 1. Process flow
-2. Technology stack
+2. [Technology stack](https://github.com/manojpramesh/blockathon-demo/wiki/Technology-stack)
 3. Smart contract
 4. API Documentation
-5. Build and Run
-6. Screenshots
+5. [Build and run](https://github.com/manojpramesh/blockathon-demo/wiki/Build-and-Run)
+6. [Screenshots](https://github.com/manojpramesh/blockathon-demo/wiki/Screenshots)
